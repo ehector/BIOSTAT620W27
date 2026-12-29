@@ -36,7 +36,7 @@ All course materials will be made available through this website.
 - [Course Syllabus](syllabus.qmd)
 - [Course Schedule](schedule.qmd)
 - [Lecture Slides](slides/)
-- [Laboratory Exercises](labs/)
+- [Lab Exercises](labs/)
 - [Homework Assignments](assignments/)
 
 Course materials and announcements may be updated throughout the semester.
