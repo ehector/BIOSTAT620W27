@@ -10,7 +10,7 @@ Our class meets at 8:30 AM every Tuesday and Thursday.
 
 # For instructors
 
-The original creator of these materials is [Dylan Cable](https://sph.umich.edu/faculty-profiles/cable-dylan.html)). I have made some modifications to update the materials for Winter 2027.
+The original creator of these materials is [Dylan Cable](https://sph.umich.edu/faculty-profiles/cable-dylan.html). I have made some modifications to update the materials for Winter 2027.
 
 Repo overview:
  - `data` contains datasets used in lecture slides.
