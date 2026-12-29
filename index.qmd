@@ -31,15 +31,7 @@ University of Michigan School of Public Health
 
 ## Course Materials
 
-All course materials will be made available through this website.
-
-- [Course Syllabus](syllabus.qmd)
-- [Course Schedule](schedule.qmd)
-- [Lecture Slides](slides/)
-- [Lab Exercises](labs/)
-- [Homework Assignments](assignments/)
-
-Course materials and announcements may be updated throughout the semester.
+All course materials will be made available through this website. Course materials and announcements may be updated throughout the semester.
 
 ## Course GitHub Repository
 
