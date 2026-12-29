@@ -143,13 +143,13 @@ Student academic misconduct may include plagiarism, cheating, fabrication, falsi
 
 Please visit the University of Michigan School of Public Health [Academic Policies and Processes](https://sph.umich.edu/research-education/education/Academic%20Policies%20and%20Processes.html) for the full academic integrity policy.
 
-### Generative Artificial Intelligence (GenAI) Policy
+## Generative Artificial Intelligence (GenAI) Policy
 
-#### Philosophy
+### Philosophy
 
 In this course, you are permitted and encouraged to use generative AI tools (such as ChatGPT, Claude, Copilot, etc.) as a learning tool, much as you would consult a tutor or a classmate. The goal is to support your understanding of the material, not to replace your own thinking and effort.
 
-#### Permitted Uses
+### Permitted Uses
 
 You may use generative AI to:
 
@@ -159,7 +159,7 @@ You may use generative AI to:
 - Assist with writing, debugging, or understanding SAS or R code.
 - Check your reasoning or interpretation of results.
 
-#### Disallowed Uses
+### Disallowed Uses
 
 The following uses of generative AI are not permitted:
 
@@ -168,7 +168,7 @@ The following uses of generative AI are not permitted:
 - Submitting work that you cannot explain or reproduce independently.
 - Failing to disclose your use of generative AI.
 
-#### Requirements
+### Requirements
 
 **Write your own solutions.** Any work you submit must ultimately be written in your own words and reflect your own understanding. You should be able to explain and defend anything you turn in. I reserve the right to ask any student, without prior warning, to explain their submitted solution. If a student is unable to do so satisfactorily, their grade on that assignment will be adjusted to accurately reflect their true understanding of the material.
 
@@ -184,17 +184,17 @@ Examples:
 
 **Think critically about AI output.** Generative AI tools can produce responses that sound confident but are incorrect, incomplete, or misleading. Always verify AI-generated answers against course materials, and treat any output with healthy skepticism. You are responsible for the accuracy of what you submit, regardless of its source.
 
-**Privacy and data.** Do not input personally identifiable information, protected data, or exam questions into generative AI tools. When using AI for this course, the University of Michigan provides U-M GPT as an institutionally supported option that operates in accordance with university data privacy policies. You are encouraged to use it.
+**Privacy and data.** Do not input personally identifiable information, protected data, or exam questions into generative AI tools. When using AI for this course, the University of Michigan provides [U-M GPT](https://its.umich.edu/computing/ai) as an institutionally supported option that operates in accordance with university data privacy policies. You are encouraged to use it.
 
-#### No Assignment Requires AI
+### No Assignment Requires AI
 
 No assignment in this course will require the use of generative AI. Students who prefer not to use these tools, for any reason, will not be penalized. AI is an optional resource, not a requirement.
 
-#### Recommended Tools
+### Recommended Tools
 
-You are welcome to use any generative AI tool that you find helpful. I recommend [U-M GPT](https://umgpt.umich.edu/) as a university-supported platform that provides access to multiple AI models in a manner consistent with U-M data privacy standards.
+You are welcome to use any generative AI tool that you find helpful. I recommend [U-M GPT](https://its.umich.edu/computing/ai) as a university-supported platform that provides access to multiple AI models in a manner consistent with U-M data privacy standards.
 
-#### Academic Integrity
+### Academic Integrity
 
 Violations of this policy will be treated as academic integrity violations under the school's academic misconduct policies.
 
@@ -204,7 +204,7 @@ When in doubt about whether a particular use is appropriate, ask yourself:
 
 If the answer is no, you have relied on it too heavily.
 
-#### Policy Updates
+### Policy Updates
 
 This policy may be updated during the semester as best practices around AI in education continue to evolve. Any changes will be communicated clearly and in advance. Students are responsible for following the most current version of this policy.
 
