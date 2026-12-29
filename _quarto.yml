@@ -1,0 +1,39 @@
+
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "BIOSTAT 620"
+  description: "Introduction to Health Data Science - Winter 2027, University of Michigan"
+  
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: schedule.qmd
+        text: Schedule
+      - href: references.qmd
+        text: References
+
+  page-footer:
+    left: |
+      University of Michigan  
+      Department of Biostatistics, School of Public Health
+
+    right: |
+      Winter 2027  
+      [View the source at GitHub](https://github.com/ehector/BIOSTAT620W27).
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    respect-user-color-scheme: true
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true

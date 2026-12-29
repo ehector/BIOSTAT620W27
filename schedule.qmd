@@ -1,0 +1,49 @@
+
+---
+title: "Schedule"
+---
+
+## Weekly schedule
+
+The course meets Tuesdays and Thursdays from 8:30–9:50 AM in SPH I, Room 3755.
+
+The schedule below outlines the topics, assignments, and important dates for Winter 2027. Topics and materials may be updated throughout the semester.
+
+| Week | Dates | Topics | Slides | Lab | Deadlines |
+|:---:|:---|:---|:---:|:---:|:---|
+| 1 | Jan 14 | Syllabus and Introduction | [Slides](slides/week00.qmd) | | |
+| 2 | Jan 19–21 | Introduction to Data Science and R | (Coming soon) | [Lab 1](labs/lab1.qmd) | |
+| 3 | Jan 26–28 | Version Control & Reproducible Research | (Coming soon) | (Coming soon) | |
+| 4 | Feb 2–4 | Exploratory Data Analysis | (Coming soon) | (Coming soon) | |
+| 5 | Feb 9–11 | Data Visualization | (Coming soon) | (Coming soon) | |
+| 6 | Feb 16–18 | Data Cleaning and Wrangling | (Coming soon) | (Coming soon) | **HW 1 Due** |
+| 7 | Feb 23–25 | Text Mining & Sentiment Analysis | (Coming soon) | (Coming soon) | |
+| 8 | Mar 2–4 | Scraping, APIs, and Regular Expressions | (Coming soon) | (Coming soon) | **HW 2 Due** |
+| 9 | Mar 9–11 | **No Class – Spring Break** | | | |
+| 10 | Mar 16–18 | Efficiency and High Performance Computing | (Coming soon) | (Coming soon) | **Midterm Project Due** |
+| 11 | Mar 23–25 | SQL and Managing Big Data | (Coming soon) | (Coming soon) | |
+| 12 | Mar 30–Apr 1 | Interactive Visualization | (Coming soon) | (Coming soon) | **HW 3 Due** |
+| 13 | Apr 6–8 | Building a Website with Quarto and GitHub | (Coming soon) | (Coming soon) | |
+| 14 | Apr 13–15 | Special Topics | (Coming soon) | | **HW 4 Due** |
+| 15 | Apr 20–22 | Special Topics | (Coming soon) | | |
+| 16 | Apr 27 | Review | | | |
+
+## Final Exam
+
+<blockquote>
+  **Thursday, May 6, 2027**
+
+  **Time:** 1:30–3:30 PM
+
+  **Location:** SPH I, Room 3755.
+
+  The final examination is worth 35% of the overall course grade.
+</blockquote>
+
+## Assignment Information
+
+Homework assignments, lab exercises, and project instructions will be made available through the course website.
+
+Assignment deadlines are indicated in the schedule above. Additional submission instructions will be provided with each assignment.
+
+Please check this page regularly for updates.

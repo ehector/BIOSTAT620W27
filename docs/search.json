@@ -1,0 +1,324 @@
+[
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "The course meets Tuesdays and Thursdays from 8:30–9:50 AM in SPH I, Room 3755.\nThe schedule below outlines the topics, assignments, and important dates for Winter 2027. Topics and materials may be updated throughout the semester.\n\n\n\nWeek\nDates\nTopics\nSlides\nLab\nDeadlines\n\n\n\n\n1\nJan 14\nSyllabus and Introduction\nSlides\n\n\n\n\n2\nJan 19–21\nIntroduction to Data Science and R\n(Coming soon)\nLab 1\n\n\n\n3\nJan 26–28\nVersion Control & Reproducible Research\n(Coming soon)\n(Coming soon)\n\n\n\n4\nFeb 2–4\nExploratory Data Analysis\n(Coming soon)\n(Coming soon)\n\n\n\n5\nFeb 9–11\nData Visualization\n(Coming soon)\n(Coming soon)\n\n\n\n6\nFeb 16–18\nData Cleaning and Wrangling\n(Coming soon)\n(Coming soon)\nHW 1 Due\n\n\n7\nFeb 23–25\nText Mining & Sentiment Analysis\n(Coming soon)\n(Coming soon)\n\n\n\n8\nMar 2–4\nScraping, APIs, and Regular Expressions\n(Coming soon)\n(Coming soon)\nHW 2 Due\n\n\n9\nMar 9–11\nNo Class – Spring Break\n\n\n\n\n\n10\nMar 16–18\nEfficiency and High Performance Computing\n(Coming soon)\n(Coming soon)\nMidterm Project Due\n\n\n11\nMar 23–25\nSQL and Managing Big Data\n(Coming soon)\n(Coming soon)\n\n\n\n12\nMar 30–Apr 1\nInteractive Visualization\n(Coming soon)\n(Coming soon)\nHW 3 Due\n\n\n13\nApr 6–8\nBuilding a Website with Quarto and GitHub\n(Coming soon)\n(Coming soon)\n\n\n\n14\nApr 13–15\nSpecial Topics\n(Coming soon)\n\nHW 4 Due\n\n\n15\nApr 20–22\nSpecial Topics\n(Coming soon)\n\n\n\n\n16\nApr 27\nReview"
+  },
+  {
+    "objectID": "schedule.html#weekly-schedule",
+    "href": "schedule.html#weekly-schedule",
+    "title": "Schedule",
+    "section": "",
+    "text": "The course meets Tuesdays and Thursdays from 8:30–9:50 AM in SPH I, Room 3755.\nThe schedule below outlines the topics, assignments, and important dates for Winter 2027. Topics and materials may be updated throughout the semester.\n\n\n\nWeek\nDates\nTopics\nSlides\nLab\nDeadlines\n\n\n\n\n1\nJan 14\nSyllabus and Introduction\nSlides\n\n\n\n\n2\nJan 19–21\nIntroduction to Data Science and R\n(Coming soon)\nLab 1\n\n\n\n3\nJan 26–28\nVersion Control & Reproducible Research\n(Coming soon)\n(Coming soon)\n\n\n\n4\nFeb 2–4\nExploratory Data Analysis\n(Coming soon)\n(Coming soon)\n\n\n\n5\nFeb 9–11\nData Visualization\n(Coming soon)\n(Coming soon)\n\n\n\n6\nFeb 16–18\nData Cleaning and Wrangling\n(Coming soon)\n(Coming soon)\nHW 1 Due\n\n\n7\nFeb 23–25\nText Mining & Sentiment Analysis\n(Coming soon)\n(Coming soon)\n\n\n\n8\nMar 2–4\nScraping, APIs, and Regular Expressions\n(Coming soon)\n(Coming soon)\nHW 2 Due\n\n\n9\nMar 9–11\nNo Class – Spring Break\n\n\n\n\n\n10\nMar 16–18\nEfficiency and High Performance Computing\n(Coming soon)\n(Coming soon)\nMidterm Project Due\n\n\n11\nMar 23–25\nSQL and Managing Big Data\n(Coming soon)\n(Coming soon)\n\n\n\n12\nMar 30–Apr 1\nInteractive Visualization\n(Coming soon)\n(Coming soon)\nHW 3 Due\n\n\n13\nApr 6–8\nBuilding a Website with Quarto and GitHub\n(Coming soon)\n(Coming soon)\n\n\n\n14\nApr 13–15\nSpecial Topics\n(Coming soon)\n\nHW 4 Due\n\n\n15\nApr 20–22\nSpecial Topics\n(Coming soon)\n\n\n\n\n16\nApr 27\nReview"
+  },
+  {
+    "objectID": "schedule.html#final-exam",
+    "href": "schedule.html#final-exam",
+    "title": "Schedule",
+    "section": "Final Exam",
+    "text": "Final Exam\n\nThursday, May 6, 2027\nTime: 1:30–3:30 PM\nLocation: SPH I, Room 3755.\nThe final examination is worth 35% of the overall course grade."
+  },
+  {
+    "objectID": "schedule.html#assignment-information",
+    "href": "schedule.html#assignment-information",
+    "title": "Schedule",
+    "section": "Assignment Information",
+    "text": "Assignment Information\nHomework assignments, lab exercises, and project instructions will be made available through the course website.\nAssignment deadlines are indicated in the schedule above. Additional submission instructions will be provided with each assignment.\nPlease check this page regularly for updates."
+  },
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Term: Winter 2027\nInstructor: Emily Hector, Associate Professor of Biostatistics\nEmail: ehector@umich.edu\nClass Meetings: Tuesdays and Thursdays, 8:30–9:50 AM\nClassroom: SPH I, Room 3755\nOffice: SPH II, Room 4172\nOffice Hours: Tuesdays, 10:00–11:00 AM\nCredits: 3\n\n\nThis course offers a systematic introduction to the scope and contents of health data arising from public health and the biomedical sciences. It focuses on rules and techniques for handling health data. Through regular lectures and practical exercises, students will develop skills for acquiring, managing, analyzing, and communicating information from health-related datasets.\nStudents will learn the tools needed to:\n\nCreate usable and reproducible datasets by accessing, scraping, and cleaning data.\nConduct exploratory data analysis and visualization.\nIdentify scientific questions that can be answered with a given dataset.\nWrite functional code in the R programming language, build basic applications, and construct a website.\n\n\n\n\nThrough this course, students will become familiar with the techniques used in data science and apply them to health-related datasets.\nStudents will learn:\n\nProgramming in R and associated tools, including Quarto, Git, and SQL.\nData visualization: selecting appropriate plots to gain insight from data.\nData collection: web scraping, data wrangling, and database management.\nExploratory data analysis: generating hypotheses while building intuition and understanding of a dataset.\nBasic computational algorithms, including simulation strategies.\nBuilding interactive tools and websites.\n\nPrerequisites: BIOSTAT 607, BIOSTAT 601, BIOSTAT 650.\nRecommended preparation: Familiarity with programming, particularly in the R language.\n\n\n\nLecture slides presented in class will be available through the course website.\n\n\n\nThe R programming language will be used throughout the semester.\nStudents should install:\n\nR\nRStudio Desktop\nQuarto\nGitHub\n\nStudents will also be expected to create a GitHub account if they do not already have one.\n\n\n\nThere are no required readings for this course.\n\n\n\nPeng, R. (2019). R Programming for Data Science. Book.\nGrolemund, G. and Wickham, H. (2017). R for Data Science. Book.\nPeng, R. (2020). Exploratory Data Analysis with R. Book.\nPeng, R., Kross, S., and Anderson, B. (2017). Mastering Software Development in R. Book.\nWickham, H. and Bryan, J. (2023). R Packages. Book.\nBaumer, B. S., Kaplan, D. T., and Horton, N. J. (2023). Modern Data Science with R. Book.\nIrizarry, R. (2024). Introduction to Data Science. Book.\n\n\n\n\n\n\n\nThis is a hands-on course, and attendance is required. Students are allowed two absences during the semester for any reason.\n\n\n\nThere will be weekly laboratory assignments, which are graded for completion. Each week, class time will be devoted to working on that week’s lab. Completing the weekly labs will count toward the overall course grade.\n\n\n\nThere will be four homework assignments throughout the semester, approximately every two weeks.\nStudents may discuss problems with one another; however, individual solutions must be submitted. Copying of solutions will not be tolerated.\n\n\n\nThe midterm project will involve performing a thorough exploratory analysis and writing a report with preliminary findings using a real-world dataset of the student’s choosing.\nThe source code and PDF report will be uploaded to GitHub.\n\n\n\nThe final examination will assess students’ understanding of the concepts, methods, and practical skills covered throughout the course.\nThe final exam is worth 30% of the overall course grade. Additional information about the examination format, scope, and logistics will be provided during the semester.\n\n\n\n\n\n\n\nAssignment\nPercentage of Grade\n\n\n\n\nAttendance\n10%\n\n\nLabs\n15%\n\n\nHomework (4 assignments)\n15%\n\n\nMidterm Project\n25%\n\n\nFinal Exam\n35%\n\n\nTOTAL\n100%\n\n\n\n\n\n\nAll assignments must be completed in Quarto (or R Markdown) and submitted through the course GitHub Issues page.\nLate assignments will be penalized by 20% for each day past the due date, up to five days late, except when verifiable extenuating circumstances can be demonstrated.\n\n\n\nPlease consult the Schedule Page for weekly topics, problem sets, readings, and other course materials.\nLinks to readings, assignments, and other materials will be posted on that page throughout the semester.\n\n\n\nThe faculty and staff of the University of Michigan School of Public Health believe that the conduct of a student registered for or taking courses in the School should be consistent with that of a professional person.\nCourtesy, honesty, and respect should be shown by students toward faculty members, guest lecturers, administrative support staff, community partners, and fellow students.\nSimilarly, students should expect faculty to treat them fairly, showing respect for their ideas and opinions and striving to help them achieve maximum benefits from their experience.\nStudent academic misconduct may include plagiarism, cheating, fabrication, falsification of records or official documents, intentional misuse of equipment or materials (including library materials), and aiding and abetting the perpetration of such acts.\nPlease visit the University of Michigan School of Public Health Academic Policies and Processes for the full academic integrity policy.\n\n\n\n\nIn this course, you are permitted and encouraged to use generative AI tools (such as ChatGPT, Claude, Copilot, etc.) as a learning tool, much as you would consult a tutor or a classmate. The goal is to support your understanding of the material, not to replace your own thinking and effort.\n\n\n\nYou may use generative AI to:\n\nAsk questions about course concepts and get explanations of material.\nGain a better understanding of problem-solving approaches.\nGet help starting a homework or lab problem when you feel stuck.\nAssist with writing, debugging, or understanding SAS or R code.\nCheck your reasoning or interpretation of results.\n\n\n\n\nThe following uses of generative AI are not permitted:\n\nCopying AI-generated text or code directly and submitting it as your own work.\nUsing AI to generate complete solutions that you then submit without substantially reworking them in your own words.\nSubmitting work that you cannot explain or reproduce independently.\nFailing to disclose your use of generative AI.\n\n\n\n\nWrite your own solutions. Any work you submit must ultimately be written in your own words and reflect your own understanding. You should be able to explain and defend anything you turn in. I reserve the right to ask any student, without prior warning, to explain their submitted solution. If a student is unable to do so satisfactorily, their grade on that assignment will be adjusted to accurately reflect their true understanding of the material.\nWrite your own code. You may use AI to help you get started or to debug, but the code you submit should be your own. You should understand every line of code in your submission.\nDisclose your use, even if you do not use generative AI. Include a brief statement at the bottom of your submission describing how you used it.\nExamples:\n\n“I asked ChatGPT to explain the difference between Type I and Type II errors in my own data context.”\n“I used Claude to help me debug an error in my R code for Question 3.”\n“I did not use generative AI for this assignment.”\n\nThink critically about AI output. Generative AI tools can produce responses that sound confident but are incorrect, incomplete, or misleading. Always verify AI-generated answers against course materials, and treat any output with healthy skepticism. You are responsible for the accuracy of what you submit, regardless of its source.\nPrivacy and data. Do not input personally identifiable information, protected data, or exam questions into generative AI tools. When using AI for this course, the University of Michigan provides U-M GPT as an institutionally supported option that operates in accordance with university data privacy policies. You are encouraged to use it.\n\n\n\nNo assignment in this course will require the use of generative AI. Students who prefer not to use these tools, for any reason, will not be penalized. AI is an optional resource, not a requirement.\n\n\n\nYou are welcome to use any generative AI tool that you find helpful. I recommend U-M GPT as a university-supported platform that provides access to multiple AI models in a manner consistent with U-M data privacy standards.\n\n\n\nViolations of this policy will be treated as academic integrity violations under the school’s academic misconduct policies.\nWhen in doubt about whether a particular use is appropriate, ask yourself:\n\nCould I explain this work to my instructor without referencing the AI output?\n\nIf the answer is no, you have relied on it too heavily.\n\n\n\nThis policy may be updated during the semester as best practices around AI in education continue to evolve. Any changes will be communicated clearly and in advance. Students are responsible for following the most current version of this policy.\n\n\n\n\n\nStudents should speak with their instructors before or during the first week of classes regarding any special needs.\nStudents seeking academic accommodations should register with Services for Students with Disabilities (SSD). SSD arranges reasonable and appropriate academic accommodations for students with disabilities.\nStudents who expect to miss classes, examinations, or other assignments as a consequence of religious observance shall be provided with a reasonable alternative opportunity to complete such academic responsibilities.\nStudents are responsible for providing faculty with reasonable notice of the dates of religious holidays on which they will be absent. Please consult the University of Michigan Office of the Provost for the complete University policy.\nStudents who are feeling ill should not come to class in person. Your grade will not be negatively impacted by missing class due to illness.\nIf you need flexibility because of illness, caregiving responsibilities, childcare responsibilities, or other circumstances, please email the instructor as soon as possible so that we can develop a plan to allow flexibility in assignment due dates."
+  },
+  {
+    "objectID": "syllabus.html#course-overview",
+    "href": "syllabus.html#course-overview",
+    "title": "Syllabus",
+    "section": "",
+    "text": "This course offers a systematic introduction to the scope and contents of health data arising from public health and the biomedical sciences. It focuses on rules and techniques for handling health data. Through regular lectures and practical exercises, students will develop skills for acquiring, managing, analyzing, and communicating information from health-related datasets.\nStudents will learn the tools needed to:\n\nCreate usable and reproducible datasets by accessing, scraping, and cleaning data.\nConduct exploratory data analysis and visualization.\nIdentify scientific questions that can be answered with a given dataset.\nWrite functional code in the R programming language, build basic applications, and construct a website."
+  },
+  {
+    "objectID": "syllabus.html#learning-objectives",
+    "href": "syllabus.html#learning-objectives",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Through this course, students will become familiar with the techniques used in data science and apply them to health-related datasets.\nStudents will learn:\n\nProgramming in R and associated tools, including Quarto, Git, and SQL.\nData visualization: selecting appropriate plots to gain insight from data.\nData collection: web scraping, data wrangling, and database management.\nExploratory data analysis: generating hypotheses while building intuition and understanding of a dataset.\nBasic computational algorithms, including simulation strategies.\nBuilding interactive tools and websites.\n\nPrerequisites: BIOSTAT 607, BIOSTAT 601, BIOSTAT 650.\nRecommended preparation: Familiarity with programming, particularly in the R language."
+  },
+  {
+    "objectID": "syllabus.html#course-slides",
+    "href": "syllabus.html#course-slides",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Lecture slides presented in class will be available through the course website."
+  },
+  {
+    "objectID": "syllabus.html#technological-proficiency-and-hardwaresoftware-required",
+    "href": "syllabus.html#technological-proficiency-and-hardwaresoftware-required",
+    "title": "Syllabus",
+    "section": "",
+    "text": "The R programming language will be used throughout the semester.\nStudents should install:\n\nR\nRStudio Desktop\nQuarto\nGitHub\n\nStudents will also be expected to create a GitHub account if they do not already have one."
+  },
+  {
+    "objectID": "syllabus.html#readings-and-supplementary-materials",
+    "href": "syllabus.html#readings-and-supplementary-materials",
+    "title": "Syllabus",
+    "section": "",
+    "text": "There are no required readings for this course.\n\n\n\nPeng, R. (2019). R Programming for Data Science. Book.\nGrolemund, G. and Wickham, H. (2017). R for Data Science. Book.\nPeng, R. (2020). Exploratory Data Analysis with R. Book.\nPeng, R., Kross, S., and Anderson, B. (2017). Mastering Software Development in R. Book.\nWickham, H. and Bryan, J. (2023). R Packages. Book.\nBaumer, B. S., Kaplan, D. T., and Horton, N. J. (2023). Modern Data Science with R. Book.\nIrizarry, R. (2024). Introduction to Data Science. Book."
+  },
+  {
+    "objectID": "syllabus.html#description-and-assessment-of-assignments",
+    "href": "syllabus.html#description-and-assessment-of-assignments",
+    "title": "Syllabus",
+    "section": "",
+    "text": "This is a hands-on course, and attendance is required. Students are allowed two absences during the semester for any reason.\n\n\n\nThere will be weekly laboratory assignments, which are graded for completion. Each week, class time will be devoted to working on that week’s lab. Completing the weekly labs will count toward the overall course grade.\n\n\n\nThere will be four homework assignments throughout the semester, approximately every two weeks.\nStudents may discuss problems with one another; however, individual solutions must be submitted. Copying of solutions will not be tolerated.\n\n\n\nThe midterm project will involve performing a thorough exploratory analysis and writing a report with preliminary findings using a real-world dataset of the student’s choosing.\nThe source code and PDF report will be uploaded to GitHub.\n\n\n\nThe final examination will assess students’ understanding of the concepts, methods, and practical skills covered throughout the course.\nThe final exam is worth 30% of the overall course grade. Additional information about the examination format, scope, and logistics will be provided during the semester."
+  },
+  {
+    "objectID": "syllabus.html#grading-breakdown",
+    "href": "syllabus.html#grading-breakdown",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Assignment\nPercentage of Grade\n\n\n\n\nAttendance\n10%\n\n\nLabs\n15%\n\n\nHomework (4 assignments)\n15%\n\n\nMidterm Project\n25%\n\n\nFinal Exam\n35%\n\n\nTOTAL\n100%"
+  },
+  {
+    "objectID": "syllabus.html#assignment-submission-policy",
+    "href": "syllabus.html#assignment-submission-policy",
+    "title": "Syllabus",
+    "section": "",
+    "text": "All assignments must be completed in Quarto (or R Markdown) and submitted through the course GitHub Issues page.\nLate assignments will be penalized by 20% for each day past the due date, up to five days late, except when verifiable extenuating circumstances can be demonstrated."
+  },
+  {
+    "objectID": "syllabus.html#schedule",
+    "href": "syllabus.html#schedule",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Please consult the Schedule Page for weekly topics, problem sets, readings, and other course materials.\nLinks to readings, assignments, and other materials will be posted on that page throughout the semester."
+  },
+  {
+    "objectID": "syllabus.html#academic-integrity",
+    "href": "syllabus.html#academic-integrity",
+    "title": "Syllabus",
+    "section": "",
+    "text": "The faculty and staff of the University of Michigan School of Public Health believe that the conduct of a student registered for or taking courses in the School should be consistent with that of a professional person.\nCourtesy, honesty, and respect should be shown by students toward faculty members, guest lecturers, administrative support staff, community partners, and fellow students.\nSimilarly, students should expect faculty to treat them fairly, showing respect for their ideas and opinions and striving to help them achieve maximum benefits from their experience.\nStudent academic misconduct may include plagiarism, cheating, fabrication, falsification of records or official documents, intentional misuse of equipment or materials (including library materials), and aiding and abetting the perpetration of such acts.\nPlease visit the University of Michigan School of Public Health Academic Policies and Processes for the full academic integrity policy.\n\n\n\n\nIn this course, you are permitted and encouraged to use generative AI tools (such as ChatGPT, Claude, Copilot, etc.) as a learning tool, much as you would consult a tutor or a classmate. The goal is to support your understanding of the material, not to replace your own thinking and effort.\n\n\n\nYou may use generative AI to:\n\nAsk questions about course concepts and get explanations of material.\nGain a better understanding of problem-solving approaches.\nGet help starting a homework or lab problem when you feel stuck.\nAssist with writing, debugging, or understanding SAS or R code.\nCheck your reasoning or interpretation of results.\n\n\n\n\nThe following uses of generative AI are not permitted:\n\nCopying AI-generated text or code directly and submitting it as your own work.\nUsing AI to generate complete solutions that you then submit without substantially reworking them in your own words.\nSubmitting work that you cannot explain or reproduce independently.\nFailing to disclose your use of generative AI.\n\n\n\n\nWrite your own solutions. Any work you submit must ultimately be written in your own words and reflect your own understanding. You should be able to explain and defend anything you turn in. I reserve the right to ask any student, without prior warning, to explain their submitted solution. If a student is unable to do so satisfactorily, their grade on that assignment will be adjusted to accurately reflect their true understanding of the material.\nWrite your own code. You may use AI to help you get started or to debug, but the code you submit should be your own. You should understand every line of code in your submission.\nDisclose your use, even if you do not use generative AI. Include a brief statement at the bottom of your submission describing how you used it.\nExamples:\n\n“I asked ChatGPT to explain the difference between Type I and Type II errors in my own data context.”\n“I used Claude to help me debug an error in my R code for Question 3.”\n“I did not use generative AI for this assignment.”\n\nThink critically about AI output. Generative AI tools can produce responses that sound confident but are incorrect, incomplete, or misleading. Always verify AI-generated answers against course materials, and treat any output with healthy skepticism. You are responsible for the accuracy of what you submit, regardless of its source.\nPrivacy and data. Do not input personally identifiable information, protected data, or exam questions into generative AI tools. When using AI for this course, the University of Michigan provides U-M GPT as an institutionally supported option that operates in accordance with university data privacy policies. You are encouraged to use it.\n\n\n\nNo assignment in this course will require the use of generative AI. Students who prefer not to use these tools, for any reason, will not be penalized. AI is an optional resource, not a requirement.\n\n\n\nYou are welcome to use any generative AI tool that you find helpful. I recommend U-M GPT as a university-supported platform that provides access to multiple AI models in a manner consistent with U-M data privacy standards.\n\n\n\nViolations of this policy will be treated as academic integrity violations under the school’s academic misconduct policies.\nWhen in doubt about whether a particular use is appropriate, ask yourself:\n\nCould I explain this work to my instructor without referencing the AI output?\n\nIf the answer is no, you have relied on it too heavily.\n\n\n\nThis policy may be updated during the semester as best practices around AI in education continue to evolve. Any changes will be communicated clearly and in advance. Students are responsible for following the most current version of this policy."
+  },
+  {
+    "objectID": "syllabus.html#students-and-disability-accommodations",
+    "href": "syllabus.html#students-and-disability-accommodations",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Students should speak with their instructors before or during the first week of classes regarding any special needs.\nStudents seeking academic accommodations should register with Services for Students with Disabilities (SSD). SSD arranges reasonable and appropriate academic accommodations for students with disabilities.\nStudents who expect to miss classes, examinations, or other assignments as a consequence of religious observance shall be provided with a reasonable alternative opportunity to complete such academic responsibilities.\nStudents are responsible for providing faculty with reasonable notice of the dates of religious holidays on which they will be absent. Please consult the University of Michigan Office of the Provost for the complete University policy.\nStudents who are feeling ill should not come to class in person. Your grade will not be negatively impacted by missing class due to illness.\nIf you need flexibility because of illness, caregiving responsibilities, childcare responsibilities, or other circumstances, please email the instructor as soon as possible so that we can develop a plan to allow flexibility in assignment due dates."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "BIOSTAT 620",
+    "section": "",
+    "text": "Welcome to BIOSTAT 620: Introduction to Health Data Science at the University of Michigan School of Public Health.\nThis course provides an introduction to the tools and techniques used to acquire, manage, analyze, and visualize health-related data. Students will develop practical skills in R programming, data science workflows, exploratory data analysis, data visualization, and reproducible research."
+  },
+  {
+    "objectID": "index.html#winter-2027",
+    "href": "index.html#winter-2027",
+    "title": "BIOSTAT 620",
+    "section": "",
+    "text": "Welcome to BIOSTAT 620: Introduction to Health Data Science at the University of Michigan School of Public Health.\nThis course provides an introduction to the tools and techniques used to acquire, manage, analyze, and visualize health-related data. Students will develop practical skills in R programming, data science workflows, exploratory data analysis, data visualization, and reproducible research."
+  },
+  {
+    "objectID": "index.html#course-information",
+    "href": "index.html#course-information",
+    "title": "BIOSTAT 620",
+    "section": "Course Information",
+    "text": "Course Information\n\nTerm: Winter 2027\nCredits: 3\nClass meetings: Tuesdays and Thursdays, 8:30–9:50 AM\nLocation: SPH I, Room 3755"
+  },
+  {
+    "objectID": "index.html#instructor",
+    "href": "index.html#instructor",
+    "title": "BIOSTAT 620",
+    "section": "Instructor",
+    "text": "Instructor\nEmily Hector\nAssociate Professor of Biostatistics\nUniversity of Michigan School of Public Health\n\nEmail: ehector@umich.edu\nOffice: SPH II, Room 4172\nOffice Hours: Tuesdays, 10:00–11:00 AM"
+  },
+  {
+    "objectID": "index.html#course-materials",
+    "href": "index.html#course-materials",
+    "title": "BIOSTAT 620",
+    "section": "Course Materials",
+    "text": "Course Materials\nAll course materials will be made available through this website.\n\nCourse Syllabus\nCourse Schedule\nLecture Slides\nLaboratory Exercises\nHomework Assignments\n\nCourse materials and announcements may be updated throughout the semester."
+  },
+  {
+    "objectID": "index.html#course-github-repository",
+    "href": "index.html#course-github-repository",
+    "title": "BIOSTAT 620",
+    "section": "Course GitHub Repository",
+    "text": "Course GitHub Repository\nThe course uses GitHub for sharing course materials and supporting reproducible data science workflows.\nVisit the BIOSTAT 620 GitHub repository.\nStudents will use R, RStudio, Quarto, and GitHub throughout the semester."
+  },
+  {
+    "objectID": "index.html#getting-started",
+    "href": "index.html#getting-started",
+    "title": "BIOSTAT 620",
+    "section": "Getting Started",
+    "text": "Getting Started\nStudents should ensure that they have access to the following software and services:\n\nR: Download R\nRStudio: Download RStudio Desktop\nQuarto: Install Quarto\nGitHub: Create a GitHub account\n\nPlease consult the syllabus for additional information about course expectations, assignments, grading, and policies."
+  },
+  {
+    "objectID": "labs/lab1.html",
+    "href": "labs/lab1.html",
+    "title": "Lab 1 - Hello R!",
+    "section": "",
+    "text": "Get acquainted with R and RStudio, which we will be using throughout the course to analyze data.\nAppreciate the value of visualization in exploring the relationship between variables.\nStart using R for building plots and calculating summary statistics.\n\nNote: This lab contains a lot of material to help you get familiar with R and RStudio, but the only materials you need to submit are your responses to the six questions at the end of the lab (in the form of an HTML or PDF file)."
+  },
+  {
+    "objectID": "labs/lab1.html#download-r",
+    "href": "labs/lab1.html#download-r",
+    "title": "Lab 1 - Hello R!",
+    "section": "Download R",
+    "text": "Download R\n\nIf you don’t have R installed.\nGo to the CRAN and download R, make sure you get the version that matches your operating system.\n\n\nIf you have R installed\nIf you have R installed run the following code\n\nR.version\n\n               _                           \nplatform       aarch64-apple-darwin23      \narch           aarch64                     \nos             darwin23                    \nsystem         aarch64, darwin23           \nstatus                                     \nmajor          4                           \nminor          6.2                         \nyear           2026                        \nmonth          10                          \nday            29                          \nsvn rev        90784                       \nlanguage       R                           \nversion.string R version 4.6.2 (2026-10-29)\nnickname       Diversified Portfolio       \n\n\nThis should tell you what version of R you are currently using. If your R version is lower then 4.3.0, I would strongly recommend updating. In general, it is a good idea to keep your R version up to date, unless you have a project right now that depends on a specific version of R."
+  },
+  {
+    "objectID": "labs/lab1.html#download-rstudio",
+    "href": "labs/lab1.html#download-rstudio",
+    "title": "Lab 1 - Hello R!",
+    "section": "Download RStudio",
+    "text": "Download RStudio\nWe recommend using RStudio as your IDE if you don’t already have it installed. You can go to the RStudio website to download and install the software. Once it is installed, open RStudio and use it to complete the rest of this lab."
+  },
+  {
+    "objectID": "labs/lab1.html#start-a-new-project",
+    "href": "labs/lab1.html#start-a-new-project",
+    "title": "Lab 1 - Hello R!",
+    "section": "Start a new Project",
+    "text": "Start a new Project\nRStudio Projects are a great way to stay organized and keep all of your work on a particular topic in one place. Project files keep track of things like the R objects you are using and which files you have open, so that you can quickly jump in and out of different work environments.\nWe’re going to start a new Project called BIOSTAT620labs. If you want to keep all of your materials for this class in one place, you may want to open Finder (MacOS) or File Explorer (Windows) and create a new folder (directory) for this class.\nIn the top right of the RStudio window, you should see a drop-down menu that says “Project: (None)”. Click on this and then “New Project…”, which will open up a dialogue box. If you had already created a BIOSTAT620labs directory, you could choose the “Existing Directory” option to associate this Project with that directory. Since we haven’t done that, we’ll use the “New Directory” option, then select the generic Project type, “New Project”. Give your new directory the name BIOSTAT620labs and use the “Browse” button to choose where you want to save it on your computer, then click “Create Project”. Now in the top right, you should see “BIOSTAT620labs” next to the R Project logo."
+  },
+  {
+    "objectID": "labs/lab1.html#create-a-quarto-document",
+    "href": "labs/lab1.html#create-a-quarto-document",
+    "title": "Lab 1 - Hello R!",
+    "section": "Create a Quarto document",
+    "text": "Create a Quarto document\nWe will use Quarto documents a lot in this course because they are fully reproducible and allow us to seamlessly integrate code and text. We expect you to use Quarto for all homework assignments and (almost) all labs.\nIn the top left, you will see a “New File” icon (a white “plus” sign in a green circle over a blank document) that leads to a drop-down menu. Click on this and then select “Quarto document…”, which will open up a dialogue box. You can leave most of the settings on their defaults for now, just give your document a title (like “Lab 1”) and an author (yourself) and click “Create”. RStudio may ask you if you would like to install a package that is required, and if so, click “Install”.\nThis will open the default Quarto document, which already contains some example content. Read through it, then remove this content. Please do not hand in assignments that contain the default content, as I have seen it plenty of times! Set up new sections in your document titled “Question 1” through “Question 6”. This document will serve as the template for your responses to this lab. Under each section title, add an R code chunk via “Insert…”, “Executable Cell”, “R”. Alternatively, you can switch to the “Source” editor (in the top left of the Editor pane) and add an R chunk by typing the following:\n```{r}\n```\nThis will create an R code chunk and any code you add inside of it will be executed when you Render the document.\nSave your Quarto markdown (qmd) file as lab-01.qmd and see what happens when you click “Render”."
+  },
+  {
+    "objectID": "labs/lab1.html#yaml",
+    "href": "labs/lab1.html#yaml",
+    "title": "Lab 1 - Hello R!",
+    "section": "YAML",
+    "text": "YAML\nThe top portion of your Quarto file (between the three dashed lines) is called YAML. It stands for “YAML Ain’t Markup Language”. It is a human-friendly data serialization standard for all programming languages. All you need to know is that this area is called the YAML (we will refer to it as such) and that it contains meta information about your document.\nOpen the Quarto (qmd) file in your project, make sure the author name is your name. You can add additional lines to the YAML section to control more aspects of your document. For example, you can set the output to be a PDF or HTML document by adding either format: pdf or format: html.\nRegardless of what output format you choose, add another line to the YAML header that reads embed-resources: true. This tells Quarto that you want to produce a “stand-alone” document that contains all images directly in the document. If you don’t do this, Quarto will often create a separate directory (called &lt;document&gt;_files) that contains these images and your output will depend on this outside directory.\nWhen you’re done, click “Render” to compile the document."
+  },
+  {
+    "objectID": "labs/lab1.html#question-1",
+    "href": "labs/lab1.html#question-1",
+    "title": "Lab 1 - Hello R!",
+    "section": "Question 1",
+    "text": "Question 1\n\nBased on the help file, how many rows and how many columns does the datasaurus_dozen file have? What are the variables included in the data frame? Add your responses to your lab report, with relevant code in the associated R code chunk, and free-form text outside of the code chunk.\n\nLet’s take a look at what these datasets are. To start, we can make a frequency table of the dataset variable:\n\ntable(datasaurus_dozen$dataset)\n\nHere, we used the $ operator to access a specific column (variable) of the dataset. Then we used the table function to summarize that variable. table is great for quickly summarizing categorical variables, but it’s not very useful for summarizing continuous variables, where most unique values are only present once. For continuous variables, try the summary function.\nThe original Datasaurus (dino) was created by Alberto Cairo in a blog post. The other Dozen were generated using simulated annealing and the process is described in the paper Same Stats, Different Graphs: Generating Datasets with Varied Appearance and Identical Statistics through Simulated Annealing by Justin Matejka and George Fitzmaurice. In the paper, the authors simulate a variety of datasets with the same summary statistics as the Datasaurus, but with very different distributions."
+  },
+  {
+    "objectID": "labs/lab1.html#question-2",
+    "href": "labs/lab1.html#question-2",
+    "title": "Lab 1 - Hello R!",
+    "section": "Question 2",
+    "text": "Question 2\n\nPlot y vs. x for the dino dataset. Then, calculate the correlation coefficient between x and y for just this dataset.\n\nBelow is the code you will need to complete this exercise. Basically, the answer is already given, but you need to include relevant bits in your Quarto document and successfully Render it and view the results.\nWe’re going to start by subsetting our data down to just the dino dataset.\n\nSubsetting\n\ndino_data &lt;- datasaurus_dozen[datasaurus_dozen$dataset == 'dino', ]\n\nThere is a lot going on here, so let’s slow down and unpack it a bit.\nThe first thing to note is the assignment operator: &lt;-. This special symbol is used to create a new object or assign a new value to an existing one. In this case, we’re creating a new object called dino_data.\nThe second important feature is the set of square brackets: []. When these come immediately after the name of an object, they are used for subsetting that object, or taking a smaller piece of it. In this case, we want to subset the datasaurus_dozen object. Since this is a two-dimensional data.frame, we can subset it by either rows or columns, or both. The comma (,) separates our row subset from our column subset. In this case, we only want to subset by row and keep all the columns, so there is nothing after the comma.\nIn R (as in Python and many other programming languages), we can check whether or not two values are equal by using the == operator. Here, we again use the $ to access the dataset variable and we check if it is equal to the value 'dino'. If it is, this comparison will return TRUE and we will keep that row. If it isn’t, this comparison will return FALSE and we will not keep that row.\n\n\nPlotting\nNext, we need to visualize these data. We will use the plot function for this, which is R’s most basic plotting function. If you provide the plot function with two numeric vectors, it will plot them in a scatter plot. Let’s see what happens when we plot the x and y variables from our dino_data object:\n\nplot(dino_data$x, dino_data$y)\n# ggplot(data = dino_data, mapping = aes(x = x, y = y)) +\n#   geom_point()\n\n(I’ve also included code for producing similar plots using the ggplot function from the ggplot2 package. This is another widely-used plotting function that includes some more aesthetically pleasing defaults, but requires more complicated syntax)\nWe will talk a lot more about the philosophy of data visualization, how to choose the right plot type, and constructing visualizations in layers in the coming weeks. But for now, you can follow along with the code that is provided.\nFor the second part of these exercises, we need to calculate a summary statistic: the correlation coefficient. The correlation coefficient, often referred to as \\(r\\) in statistics, measures the linear association between two variables. You will see that some of the pairs of variables we plot do not have a linear relationship between them. This is exactly why we want to visualize first: visualize to assess the form of the relationship, and calculate \\(r\\) only if relevant. In this case, calculating a correlation coefficient really doesn’t make sense since the relationship between x and y is definitely not linear – it’s dinosaurial!\nBut, for illustrative purposes, let’s calculate correlation coefficient between x and y. Like plot, the cor function takes two numeric variables and calculates their correlation coefficient:\n\ncor(dino_data$x, dino_data$y)\n# dino_data |&gt;\n#   summarize(r = cor(x, y))\n\n(I’ve also included the “tidyverse” way of calculating this value. The “tidyverse” is a collection of packages that includes ggplot2 and is based on the concept of “tidy”, rectangular datasets. We will tend to focus on the “Base R” way of doing things, as learning the “tidyverse” coding style is almost like learning another language in addition to R)"
+  },
+  {
+    "objectID": "labs/lab1.html#question-3",
+    "href": "labs/lab1.html#question-3",
+    "title": "Lab 1 - Hello R!",
+    "section": "Question 3",
+    "text": "Question 3\n\nNow try it on your own! Plot y vs. x for the star dataset, another one of the datasaurus_dozen. You can (and should) re-use code we introduced above, just replace the dataset name with the desired dataset. Then, calculate the correlation coefficient between x and y for this dataset. How does this value compare to the r of dino?"
+  },
+  {
+    "objectID": "labs/lab1.html#question-4",
+    "href": "labs/lab1.html#question-4",
+    "title": "Lab 1 - Hello R!",
+    "section": "Question 4",
+    "text": "Question 4\n\nPlot y vs. x for the circle dataset. You can (and should) reuse code we introduced above, just replace the dataset name with the desired dataset. Then, calculate the correlation coefficient between x and y for this dataset. How does this value compare to the r of dino?"
+  },
+  {
+    "objectID": "labs/lab1.html#question-5",
+    "href": "labs/lab1.html#question-5",
+    "title": "Lab 1 - Hello R!",
+    "section": "Question 5",
+    "text": "Question 5\nNow let’s plot all 13 datasets at once. In order to do this we will make use of the layout function. This function allows you to put multiple plots in the same plotting window. We will create a 4x4 matrix containing the values 1 through 16 and pass this to layout, which lets it know where we want each plot to go (we only have 13 datasets, so there will be a few empty spots at the end). This may be too many plots for a small viewing window, so if you get the error message Error in plot.new() : figure margins too large, try making your plotting window larger.\nThen we use a for loop to perform a set of actions over every unique value of the dataset variable. This creates a new object, called name, that takes on each of those unique values, but it only exists within the context (interior) of the loop. Then we subset and plot the data, as we have before.\n\nlayout(matrix(1:16, nrow=4, ncol=4))\nfor(name in unique(datasaurus_dozen$dataset)){\n  subset &lt;- datasaurus_dozen[datasaurus_dozen$dataset == name, ]\n  plot(subset$x, subset$y, main = name)\n}\nlayout(1)\n\n\n# ggplot(datasaurus_dozen, aes(x = x, y = y, color = dataset))+\n#   geom_point()+\n#   facet_wrap(~ dataset, ncol = 3) +\n#   theme(legend.position = \"none\")\n\nThe second call to layout will reset the plotting window, so that the next plot will take up the entire window, rather than 1/16th of it.\nOptional:If you really want to maximize the plotting area of this figure, you can also adjust the plotting margins via the par function (short for “graphical parameters”). The setting for margins is called mar and it takes a vector of length 4, specifying the bottom, left, top, and right margins, in order (the units are lines of text). You can set each margin to a value of 2 with par(mar = c(2,2,2,2)) and then reset to the default values with par(mar = c(5,4,4,2) + 0.1)."
+  },
+  {
+    "objectID": "labs/lab1.html#question-6",
+    "href": "labs/lab1.html#question-6",
+    "title": "Lab 1 - Hello R!",
+    "section": "Question 6",
+    "text": "Question 6\nFinally, we want to calculate the correlation between the x and y variables for all 13 datasets. Like before, we will use a loop, but this time, since we want to return a specific value every time through the loop, we will use the sapply function. sapply is useful way to apply a function to every element of a vector. In this case, we provide the vector of unique dataset names (like before) and then our own custom function. This function subsets the data as before, and then returns the correlation coefficient as the output of the function.\n\nsapply(unique(datasaurus_dozen$dataset), function(name){\n    subset &lt;- datasaurus_dozen[datasaurus_dozen$dataset == name, ]\n    return(cor(subset$x, subset$y))\n})\n\n\n# datasaurus_dozen |&gt;\n#   group_by(dataset) |&gt;\n#   summarize(r = cor(x, y))\n\nYou’re now done with the data analysis exercises, but we’d like you to do two more things:\nResize your figures:\nAdd the fields fig-width and fig-height to the YAML header of your document. These will allow you to specify the size (in inches) of any figures generated by the code chunks in your report.\nYou can also use different figure sizes for different figures. If you are in the Visual editor mode, switch to Source mode. Notice that each R chunk starts and ends with three backticks. Click on the gear icon in the top right of a code chunk and select “Use custom figure size” in the pop-up menu. Set the height and width of the figures and hit Apply when done. Then, render your document and see how you like the new sizes. Try making the plot for Question 5 larger, until you are happy with its size. Note that changing the figure sizes added new options to these chunks: fig.width and fig.height. You can change them by defining different values directly in your Quarto document as well.\nChange the look of your report:\nIf you have time, you can explore the different ways you can add styling to your document. Try adding a theme field to the YAML header and see if you can find valid names of different themes.\nHere is a Quarto cheatsheet and a general markdown cheatsheet that shows some of the many cool features you can make use of in a Quarto document."
+  },
+  {
+    "objectID": "slides/week00.html#r-in-the-terminal",
+    "href": "slides/week00.html#r-in-the-terminal",
+    "title": "Welcome!",
+    "section": "R in the terminal",
+    "text": "R in the terminal"
+  },
+  {
+    "objectID": "slides/week00.html#r-rstudio",
+    "href": "slides/week00.html#r-rstudio",
+    "title": "Welcome!",
+    "section": "R + RStudio",
+    "text": "R + RStudio"
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "R. A platform for statistical computing.\nRStudio. An IDE for R. The most straightforward way to get into using R and Quarto.\nR Graphics Cookbook. Complete guide to plotting data with ggplot.\nR Style Guide. Write readable code.\nRStudio Cheatsheets Other quick guides, including information about using RStudio’s IDE and some of the main tools in R."
+  },
+  {
+    "objectID": "references.html#r",
+    "href": "references.html#r",
+    "title": "References",
+    "section": "",
+    "text": "R. A platform for statistical computing.\nRStudio. An IDE for R. The most straightforward way to get into using R and Quarto.\nR Graphics Cookbook. Complete guide to plotting data with ggplot.\nR Style Guide. Write readable code.\nRStudio Cheatsheets Other quick guides, including information about using RStudio’s IDE and some of the main tools in R."
+  },
+  {
+    "objectID": "references.html#quarto",
+    "href": "references.html#quarto",
+    "title": "References",
+    "section": "Quarto",
+    "text": "Quarto\n\nQuarto An integrated, open-source publishing system. Generalizes and expands upon a lot of the functionality of RMarkdown.\nQuarto Guide Comprehensive guide to creating a wide range of documents and presentations with Quarto."
+  },
+  {
+    "objectID": "references.html#git-github",
+    "href": "references.html#git-github",
+    "title": "References",
+    "section": "Git / GitHub",
+    "text": "Git / GitHub\n\nGit. Version control system. Installs with Apple’s Developer Tools, or get the latest version via Homebrew.\nGitHub. Host public Git repositories for free. Pay to host private ones. Also a source for publicly available code (e.g. R packages and utilities) written by other people.\nGitHub Docs Tutorials for performing various actions using git and GitHub, from beginner to advanced."
+  },
+  {
+    "objectID": "references.html#markdown-r-markdown",
+    "href": "references.html#markdown-r-markdown",
+    "title": "References",
+    "section": "Markdown / R Markdown",
+    "text": "Markdown / R Markdown\n\nMarkdown tutorial: An interactive tutorial to practice using Markdown.\nMarkdown cheatsheet: Useful one-page reminder of Markdown syntax.\nR Markdown Cheatsheet An overview of Markdown and RMarkdown conventions.\nR Markdown documentation from the makers of RStudio. Lots of good examples."
+  },
+  {
+    "objectID": "references.html#data-science",
+    "href": "references.html#data-science",
+    "title": "References",
+    "section": "Data Science",
+    "text": "Data Science\n\nViridical Data Science Great book on the practice of data science by Bin Yu and Rebecca Barter.\nR Programming for Data Science Book on using R for data science, by Roger Peng.\nJenny Bryan’s Stat 545. Notes and tutorials for a Data Analysis course taught by Jennifer Bryan at the University of British Columbia. Lots of useful material.\nThe Plain Person’s Guide to Plain Text Social Science: Why you should write data-based reports using plain-text tools.\nKarl Broman’s Tutorials and Guides Accurate and concise guides to many of the tools and topics described here, including getting started with reproducible research, using git and GitHub, and working with knitr.\nMakefiles for OCR and converting Shapefiles. Some further examples of Makefiles in the data-analysis pipeline, by Lincoln Mullen\nIntroduction to Data Science Great practical book on data science in R by Rafael Irizarry."
+  },
+  {
+    "objectID": "references.html#tools",
+    "href": "references.html#tools",
+    "title": "References",
+    "section": "Tools",
+    "text": "Tools\n\nApple’s Developer Tools Unix toolchain. Install directly with xcode-select --install, or just try to use e.g. git from the terminal and have OS X prompt you to install the tools.\nHomebrew package manager. A convenient way to install several of the tools here, including Emacs and Pandoc.\nR. A platform for statistical computing.\nPython and SciPy. Python is a general-purpose programming language increasingly used in data manipulation and analysis.\nRStudio. An IDE for R. The most straightforward way to get into using R and RMarkdown.\nTeX and LaTeX. A typesetting and document preparation system. You can write files in .tex format directly, but it is more useful to just have it available in the background for other tools to use. The MacTeX Distribution is the one to install for macOS.\nPandoc. Converts plain-text documents to and from a wide variety of formats. Can be installed with Homebrew. Be sure to also install pandoc-citeproc for processing citations and bibliographies, and pandoc-crossref for producing cross-references and labels.\nGit. Version control system. Installs with Apple’s Developer Tools, or get the latest version via Homebrew.\nGitHub. Host public Git repositories for free. Pay to host private ones. Also a source for publicly available code (e.g. R packages and utilities) written by other people.\nGNU Make. You tell make what the steps are to create the pieces of a document or program. As you edit and change the various pieces, it automatically figures out which pieces need to be updated and recompiled, and issues the commands to do that. See Karl Broman’s Minimal Make for a short introduction. Make will be installed automatically with Apple’s developer tools.\nlintr and flycheck. Tools that nudge you to write neater code.\nZotero. A citation manager that incorporates PDF storage, annotation, and other features. Zotero is free to use and can export to BibTeX/BibLaTeX files."
+  },
+  {
+    "objectID": "references.html#paid-applications-and-services",
+    "href": "references.html#paid-applications-and-services",
+    "title": "References",
+    "section": "Paid Applications and Services",
+    "text": "Paid Applications and Services\n\nBackblaze. Secure off-site backup.\nMarked 2. Live HTML previewing of Markdown documents. Mac OS X only.\nSublime Text. Python-based text editor.\nMendeley, and Papers are additional citation managers that incorporate PDF storage, annotation, and other features. Mendeley has a premium tier. Papers is a paid application after a trial period. I haven’t used either of these, so I can’t confirm whether or not they export to BibTeX/BibLaTeX files. Papers can supposedly output citation keys in pandoc’s format, among several others."
+  },
+  {
+    "objectID": "references.html#data",
+    "href": "references.html#data",
+    "title": "References",
+    "section": "Data",
+    "text": "Data\nMany of these websites offer publicly available datasets that can be used for research or class projects.\n\nHealth and Biological data\n\nCDC National Center for Health Statistics\nNIH Cancer Surveillance\nWorld Health Organization WHO data\nUniProt data\nThe Gene Ontology Project\nGene Expression Omnibus Data\nUS Center for Disease Control and Prevention Data\nCovid Data CovidTracker\nBureau of Transportation Statistics\n\n\n\nAcademic Publications and related\n\nFigshare data repository\nZenodo data repository\nHarvard Dataverse\nElsevier Developers API\n\n\n\nGovernment data\n\nUS Open Data Initiative DATA.GOV\nCensus Data Explorer and National Historical Geographic Information System (NHGIS)\nBureau of Economic Analysis\nBureau of Labor Statistics\nHousing data Zillow\nBureau of Justice Statistics National Center for Education Statistics: The Nation’s Report Card\n\n\n\nOther data\n\nWorld Bank open data\nInter-university Consortium for Political and Social Research (ICPSR)\nFiveThirtyEight open data\nKaggle datasets\nLiterally all of Wikipedia\n\n\n\nSocial Networks\n\nGitHub Developers API\nInstagram Developers API\nLinkedIn Developers API"
+  }
+]

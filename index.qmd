@@ -1,0 +1,61 @@
+
+---
+title: "BIOSTAT 620"
+subtitle: "Introduction to Health Data Science"
+toc: false
+---
+
+## Winter 2027
+
+Welcome to BIOSTAT 620: Introduction to Health Data Science at the University of Michigan School of Public Health.
+
+This course provides an introduction to the tools and techniques used to acquire, manage, analyze, and visualize health-related data. Students will develop practical skills in R programming, data science workflows, exploratory data analysis, data visualization, and reproducible research.
+
+## Course Information
+
+- **Term:** Winter 2027
+- **Credits:** 3
+- **Class meetings:** Tuesdays and Thursdays, 8:30–9:50 AM
+- **Location:** SPH I, Room 3755
+
+## Instructor
+
+**Emily Hector**
+
+Associate Professor of Biostatistics  
+University of Michigan School of Public Health
+
+- **Email:** [ehector@umich.edu](mailto:ehector@umich.edu)
+- **Office:** SPH II, Room 4172
+- **Office Hours:** Tuesdays, 10:00–11:00 AM
+
+## Course Materials
+
+All course materials will be made available through this website.
+
+- [Course Syllabus](syllabus.qmd)
+- [Course Schedule](schedule.qmd)
+- [Lecture Slides](slides/)
+- [Laboratory Exercises](labs/)
+- [Homework Assignments](assignments/)
+
+Course materials and announcements may be updated throughout the semester.
+
+## Course GitHub Repository
+
+The course uses GitHub for sharing course materials and supporting reproducible data science workflows.
+
+[Visit the BIOSTAT 620 GitHub repository](https://github.com/ehector/BIOSTAT620W27).
+
+Students will use R, RStudio, Quarto, and GitHub throughout the semester.
+
+## Getting Started
+
+Students should ensure that they have access to the following software and services:
+
+1. **R:** [Download R](https://cran.r-project.org/)
+2. **RStudio:** [Download RStudio Desktop](https://posit.co/download/rstudio-desktop/)
+3. **Quarto:** [Install Quarto](https://quarto.org/docs/get-started/)
+4. **GitHub:** [Create a GitHub account](https://github.com/)
+
+Please consult the syllabus for additional information about course expectations, assignments, grading, and policies.

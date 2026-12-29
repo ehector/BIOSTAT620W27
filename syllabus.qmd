@@ -1,0 +1,224 @@
+
+---
+title: "Syllabus"
+---
+
+# BIOSTAT 620: Introduction to Health Data Science
+
+**Term:** Winter 2027
+
+**Instructor:** Emily Hector, Associate Professor of Biostatistics
+
+**Email:** [ehector@umich.edu](mailto:ehector@umich.edu)
+
+**Class Meetings:** Tuesdays and Thursdays, 8:30–9:50 AM
+
+**Classroom:** SPH I, Room 3755
+
+**Office:** SPH II, Room 4172
+
+**Office Hours:** Tuesdays, 10:00–11:00 AM
+
+**Credits:** 3
+
+## Course Overview
+
+This course offers a systematic introduction to the scope and contents of health data arising from public health and the biomedical sciences. It focuses on rules and techniques for handling health data. Through regular lectures and practical exercises, students will develop skills for acquiring, managing, analyzing, and communicating information from health-related datasets.
+
+Students will learn the tools needed to:
+
+1. Create usable and reproducible datasets by accessing, scraping, and cleaning data.
+2. Conduct exploratory data analysis and visualization.
+3. Identify scientific questions that can be answered with a given dataset.
+4. Write functional code in the R programming language, build basic applications, and construct a website.
+
+## Learning Objectives
+
+Through this course, students will become familiar with the techniques used in data science and apply them to health-related datasets.
+
+Students will learn:
+
+- Programming in R and associated tools, including Quarto, Git, and SQL.
+- Data visualization: selecting appropriate plots to gain insight from data.
+- Data collection: web scraping, data wrangling, and database management.
+- Exploratory data analysis: generating hypotheses while building intuition and understanding of a dataset.
+- Basic computational algorithms, including simulation strategies.
+- Building interactive tools and websites.
+
+**Prerequisites:** BIOSTAT 607, BIOSTAT 601, BIOSTAT 650.
+
+**Recommended preparation:** Familiarity with programming, particularly in the R language.
+
+## Course Slides
+
+Lecture slides presented in class will be available through the [course website](https://ehector.github.io/BIOSTAT620W27/).
+
+## Technological Proficiency and Hardware/Software Required
+
+The R programming language will be used throughout the semester.
+
+Students should install:
+
+- [R](https://cran.r-project.org/)
+- [RStudio Desktop](https://posit.co/download/rstudio-desktop/)
+- [Quarto](https://quarto.org/docs/get-started/)
+- [GitHub](https://github.com/)
+
+Students will also be expected to create a GitHub account if they do not already have one.
+
+## Readings and Supplementary Materials
+
+There are no required readings for this course.
+
+### Supplementary References
+
+1. Peng, R. (2019). *R Programming for Data Science*. [Book](https://bookdown.org/rdpeng/rprogdatascience/).
+2. Grolemund, G. and Wickham, H. (2017). *R for Data Science*. [Book](https://r4ds.had.co.nz/).
+3. Peng, R. (2020). *Exploratory Data Analysis with R*. [Book](https://bookdown.org/rdpeng/exdata/).
+4. Peng, R., Kross, S., and Anderson, B. (2017). *Mastering Software Development in R*. [Book](https://bookdown.org/rdpeng/RProgDA/).
+5. Wickham, H. and Bryan, J. (2023). *R Packages*. [Book](https://r-pkgs.org/).
+6. Baumer, B. S., Kaplan, D. T., and Horton, N. J. (2023). *Modern Data Science with R*. [Book](https://mdsr-book.github.io/mdsr3e/).
+7. Irizarry, R. (2024). *Introduction to Data Science*. [Book](https://rafalab.dfci.harvard.edu/dsbook/).
+
+## Description and Assessment of Assignments
+
+### Attendance
+
+This is a hands-on course, and attendance is required. Students are allowed two absences during the semester for any reason.
+
+### Labs
+
+There will be weekly laboratory assignments, which are graded for completion. Each week, class time will be devoted to working on that week's lab. Completing the weekly labs will count toward the overall course grade.
+
+### Homework
+
+There will be four homework assignments throughout the semester, approximately every two weeks.
+
+Students may discuss problems with one another; however, individual solutions must be submitted. Copying of solutions will not be tolerated.
+
+### Midterm Project
+
+The midterm project will involve performing a thorough exploratory analysis and writing a report with preliminary findings using a real-world dataset of the student's choosing.
+
+The source code and PDF report will be uploaded to GitHub.
+
+### Final Exam
+
+The final examination will assess students' understanding of the concepts, methods, and practical skills covered throughout the course.
+
+The final exam is worth 30% of the overall course grade. Additional information about the examination format, scope, and logistics will be provided during the semester.
+
+## Grading Breakdown
+
+| Assignment | Percentage of Grade |
+|:---|---:|
+| Attendance | 10% |
+| Labs | 15% |
+| Homework (4 assignments) | 15% |
+| Midterm Project | 25% |
+| Final Exam | 35% |
+| **TOTAL** | **100%** |
+
+## Assignment Submission Policy
+
+All assignments must be completed in Quarto (or R Markdown) and submitted through the [course GitHub Issues page](https://github.com/ehector/BIOSTAT620W27/issues).
+
+Late assignments will be penalized by 20% for each day past the due date, up to five days late, except when verifiable extenuating circumstances can be demonstrated.
+
+## Schedule
+
+Please consult the [Schedule Page](schedule.qmd) for weekly topics, problem sets, readings, and other course materials.
+
+Links to readings, assignments, and other materials will be posted on that page throughout the semester.
+
+## Academic Integrity
+
+The faculty and staff of the University of Michigan School of Public Health believe that the conduct of a student registered for or taking courses in the School should be consistent with that of a professional person.
+
+Courtesy, honesty, and respect should be shown by students toward faculty members, guest lecturers, administrative support staff, community partners, and fellow students.
+
+Similarly, students should expect faculty to treat them fairly, showing respect for their ideas and opinions and striving to help them achieve maximum benefits from their experience.
+
+Student academic misconduct may include plagiarism, cheating, fabrication, falsification of records or official documents, intentional misuse of equipment or materials (including library materials), and aiding and abetting the perpetration of such acts.
+
+Please visit the University of Michigan School of Public Health [Academic Policies and Processes](https://sph.umich.edu/research-education/education/Academic%20Policies%20and%20Processes.html) for the full academic integrity policy.
+
+### Generative Artificial Intelligence (GenAI) Policy
+
+#### Philosophy
+
+In this course, you are permitted and encouraged to use generative AI tools (such as ChatGPT, Claude, Copilot, etc.) as a learning tool, much as you would consult a tutor or a classmate. The goal is to support your understanding of the material, not to replace your own thinking and effort.
+
+#### Permitted Uses
+
+You may use generative AI to:
+
+- Ask questions about course concepts and get explanations of material.
+- Gain a better understanding of problem-solving approaches.
+- Get help starting a homework or lab problem when you feel stuck.
+- Assist with writing, debugging, or understanding SAS or R code.
+- Check your reasoning or interpretation of results.
+
+#### Disallowed Uses
+
+The following uses of generative AI are not permitted:
+
+- Copying AI-generated text or code directly and submitting it as your own work.
+- Using AI to generate complete solutions that you then submit without substantially reworking them in your own words.
+- Submitting work that you cannot explain or reproduce independently.
+- Failing to disclose your use of generative AI.
+
+#### Requirements
+
+**Write your own solutions.** Any work you submit must ultimately be written in your own words and reflect your own understanding. You should be able to explain and defend anything you turn in. I reserve the right to ask any student, without prior warning, to explain their submitted solution. If a student is unable to do so satisfactorily, their grade on that assignment will be adjusted to accurately reflect their true understanding of the material.
+
+**Write your own code.** You may use AI to help you get started or to debug, but the code you submit should be your own. You should understand every line of code in your submission.
+
+**Disclose your use, even if you do not use generative AI.** Include a brief statement at the bottom of your submission describing how you used it.
+
+Examples:
+
+- "I asked ChatGPT to explain the difference between Type I and Type II errors in my own data context."
+- "I used Claude to help me debug an error in my R code for Question 3."
+- "I did not use generative AI for this assignment."
+
+**Think critically about AI output.** Generative AI tools can produce responses that sound confident but are incorrect, incomplete, or misleading. Always verify AI-generated answers against course materials, and treat any output with healthy skepticism. You are responsible for the accuracy of what you submit, regardless of its source.
+
+**Privacy and data.** Do not input personally identifiable information, protected data, or exam questions into generative AI tools. When using AI for this course, the University of Michigan provides U-M GPT as an institutionally supported option that operates in accordance with university data privacy policies. You are encouraged to use it.
+
+#### No Assignment Requires AI
+
+No assignment in this course will require the use of generative AI. Students who prefer not to use these tools, for any reason, will not be penalized. AI is an optional resource, not a requirement.
+
+#### Recommended Tools
+
+You are welcome to use any generative AI tool that you find helpful. I recommend [U-M GPT](https://umgpt.umich.edu/) as a university-supported platform that provides access to multiple AI models in a manner consistent with U-M data privacy standards.
+
+#### Academic Integrity
+
+Violations of this policy will be treated as academic integrity violations under the school's academic misconduct policies.
+
+When in doubt about whether a particular use is appropriate, ask yourself:
+
+> Could I explain this work to my instructor without referencing the AI output?
+
+If the answer is no, you have relied on it too heavily.
+
+#### Policy Updates
+
+This policy may be updated during the semester as best practices around AI in education continue to evolve. Any changes will be communicated clearly and in advance. Students are responsible for following the most current version of this policy.
+
+
+## Students and Disability Accommodations
+
+Students should speak with their instructors before or during the first week of classes regarding any special needs.
+
+Students seeking academic accommodations should register with [Services for Students with Disabilities (SSD)](https://ssd.umich.edu/). SSD arranges reasonable and appropriate academic accommodations for students with disabilities.
+
+Students who expect to miss classes, examinations, or other assignments as a consequence of religious observance shall be provided with a reasonable alternative opportunity to complete such academic responsibilities.
+
+Students are responsible for providing faculty with reasonable notice of the dates of religious holidays on which they will be absent. Please consult the University of Michigan Office of the Provost for the complete University policy.
+
+Students who are feeling ill should not come to class in person. Your grade will not be negatively impacted by missing class due to illness.
+
+If you need flexibility because of illness, caregiving responsibilities, childcare responsibilities, or other circumstances, please email the instructor as soon as possible so that we can develop a plan to allow flexibility in assignment due dates.
